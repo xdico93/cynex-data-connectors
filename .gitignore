@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+dist/
+*.egg-info/
+# 用户本机配置与凭证绝不入库
+connectors.json
+.env

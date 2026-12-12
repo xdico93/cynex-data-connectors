@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cynex-data-connectors"
+version = "0.1.0"
+description = "Cynex 本地版合规开源数据连接器框架：用户自行配置数据源，本机直连"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+baostock = ["baostock"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
